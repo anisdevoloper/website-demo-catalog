@@ -227,13 +227,39 @@ form input,form select,form textarea{width:100%!important;max-width:100%;box-siz
 form label{display:block}
 .form-row,.field-row,.form-grid,.fields,.checkout-grid,.order-grid{grid-template-columns:1fr!important}
 }
-</style></head>
+</style><style>/* restaurant-cart-icon + mobile-header-name-fix */
+header .cartbtn{display:inline-flex;align-items:center;gap:6px}
+header .cartbtn .cart-ico{width:17px;height:17px;flex:none;display:block}
+@media(max-width:767px){
+header .logo{min-width:0!important;overflow:hidden}
+header .logo>span:last-child{min-width:0;overflow:hidden}
+header .logo .name{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+}
+@media(max-width:680px){
+header .bar{gap:7px!important;padding-left:12px!important;padding-right:12px!important}
+header .logo{gap:7px!important}
+header .logo .mark{width:36px;height:36px;font-size:17px}
+header .logo .name{font-size:15.5px!important}
+header .lang{flex:none!important}
+header .lang button{padding:4px 7px!important;font-size:11.5px!important;min-height:28px!important}
+header .cartbtn{padding:6px 10px!important;font-size:13px!important;gap:5px;flex:none!important}
+header .cartbtn .cart-ico{width:16px;height:16px}
+header .burger{padding:6px 5px!important;flex:none!important}
+header .burger span{width:22px}
+}
+@media(max-width:360px){
+header .logo .name{font-size:14.5px!important}
+header .lang button{padding:4px 6px!important}
+header .cartbtn{padding:6px 8px!important}
+}
+</style>
+</head>
 <body>
 <header class="site"><div class="bar">
 <a class="logo" href="#home"><span class="mark">দ</span><span><span class="name"><span data-bn="দস্তরখান" data-en="Dastarkhan">দস্তরখান</span></span><br><span class="sub"><span data-bn="ফাইন ডাইনিং বাংলা রেস্তোরাঁ" data-en="Fine Dining Bengali Restaurant">ফাইন ডাইনিং বাংলা রেস্তোরাঁ</span></span></span></a>
 <nav class="main"><a href="#home"><span data-bn="হোম" data-en="Home">হোম</span></a><a href="#about"><span data-bn="আমাদের কথা" data-en="About">আমাদের কথা</span></a><a href="#menu"><span data-bn="মেনু" data-en="Menu">মেনু</span></a><a href="#sets"><span data-bn="সেট মেনু" data-en="Set Menu">সেট মেনু</span></a><a href="#gallery"><span data-bn="গ্যালারি" data-en="Gallery">গ্যালারি</span></a><a href="#reviews"><span data-bn="রিভিউ" data-en="Reviews">রিভিউ</span></a><a href="#book"><span data-bn="টেবিল বুকিং" data-en="Book a Table">টেবিল বুকিং</span></a><a href="#contact"><span data-bn="যোগাযোগ" data-en="Contact">যোগাযোগ</span></a></nav>
 <div class="lang"><button id="langBn" class="on">বাংলা</button><button id="langEn">EN</button></div>
-<button class="cartbtn" id="cartOpen"><span data-bn="কার্ট" data-en="Cart">কার্ট</span><span class="count" id="cartCount">0</span></button>
+<button class="cartbtn" id="cartOpen"><svg class="cart-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="20" r="1.6" fill="currentColor" stroke="none"/><circle cx="17" cy="20" r="1.6" fill="currentColor" stroke="none"/><path d="M2.5 3h2.2l2.5 12.2a1.6 1.6 0 0 0 1.6 1.3h7.9a1.6 1.6 0 0 0 1.6-1.2L20.5 7H6"/></svg><span data-bn="কার্ট" data-en="Cart">কার্ট</span><span class="count" id="cartCount">0</span></button>
 <button class="burger" id="burger" aria-label="menu"><span></span><span></span><span></span></button>
 </div></header>
 <div class="mobile-menu" id="mobileMenu"><a href="#home"><span data-bn="হোম" data-en="Home">হোম</span></a><a href="#about"><span data-bn="আমাদের কথা" data-en="About">আমাদের কথা</span></a><a href="#menu"><span data-bn="মেনু" data-en="Menu">মেনু</span></a><a href="#sets"><span data-bn="সেট মেনু" data-en="Set Menu">সেট মেনু</span></a><a href="#gallery"><span data-bn="গ্যালারি" data-en="Gallery">গ্যালারি</span></a><a href="#reviews"><span data-bn="রিভিউ" data-en="Reviews">রিভিউ</span></a><a href="#book"><span data-bn="টেবিল বুকিং" data-en="Book a Table">টেবিল বুকিং</span></a><a href="#contact"><span data-bn="যোগাযোগ" data-en="Contact">যোগাযোগ</span></a></div>
@@ -316,7 +342,7 @@ form label{display:block}
 <div><h4><span data-bn="খোলার সময়" data-en="Opening Hours">খোলার সময়</span></h4><p><span data-bn="প্রতিদিন দুপুর 12টা — রাত 11:30টা" data-en="Every day, 12:00 PM — 11:30 PM">প্রতিদিন দুপুর 12টা — রাত 11:30টা</span></p>
 <p style="margin-top:14px"><a class="btn accent" href="#book" style="padding:10px 24px"><span data-bn="টেবিল বুক করুন" data-en="Book a Table">টেবিল বুক করুন</span></a></p></div>
 </div>
-<div class="copy">© <span id="year">2026</span> <span data-bn="দস্তরখান" data-en="Dastarkhan">দস্তরখান</span> · <span data-bn="সর্বস্বত্ব সংরক্ষিত" data-en="All rights reserved">সর্বস্বত্ব সংরক্ষিত</span> · <span data-bn="ডেমো ওয়েবসাইট — নাম, দাম ও তথ্য নমুনা" data-en="Demo website — name, prices and details are samples">ডেমো ওয়েবসাইট — নাম, দাম ও তথ্য নমুনা</span></div>
+<div class="copy">© <span id="year">2026</span> <span data-bn="দস্তরখান" data-en="Dastarkhan">দস্তরখান</span> · <span data-bn="সর্বস্বত্ব সংরক্ষিত" data-en="All rights reserved">সর্বস্বত্ব সংরক্ষিত</span></div>
 </div>
 </footer>
 <a class="wa-float-std" href="https://wa.me/8801811227735?text=Hello%20Dastarkhan%2C%20I%20want%20to%20book%20a%20table" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#fff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.074-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></a>
