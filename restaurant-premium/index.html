@@ -227,39 +227,13 @@ form input,form select,form textarea{width:100%!important;max-width:100%;box-siz
 form label{display:block}
 .form-row,.field-row,.form-grid,.fields,.checkout-grid,.order-grid{grid-template-columns:1fr!important}
 }
-</style><style>/* restaurant-cart-icon + mobile-header-name-fix */
-header .cartbtn{display:inline-flex;align-items:center;gap:6px}
-header .cartbtn .cart-ico{width:17px;height:17px;flex:none;display:block}
-@media(max-width:767px){
-header .logo{min-width:0!important;overflow:hidden}
-header .logo>span:last-child{min-width:0;overflow:hidden}
-header .logo .name{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-}
-@media(max-width:680px){
-header .bar{gap:7px!important;padding-left:12px!important;padding-right:12px!important}
-header .logo{gap:7px!important}
-header .logo .mark{width:36px;height:36px;font-size:17px}
-header .logo .name{font-size:15.5px!important}
-header .lang{flex:none!important}
-header .lang button{padding:4px 7px!important;font-size:11.5px!important;min-height:28px!important}
-header .cartbtn{padding:6px 10px!important;font-size:13px!important;gap:5px;flex:none!important}
-header .cartbtn .cart-ico{width:16px;height:16px}
-header .burger{padding:6px 5px!important;flex:none!important}
-header .burger span{width:22px}
-}
-@media(max-width:360px){
-header .logo .name{font-size:14.5px!important}
-header .lang button{padding:4px 6px!important}
-header .cartbtn{padding:6px 8px!important}
-}
-</style>
-</head>
+</style></head>
 <body>
 <header class="site"><div class="bar">
 <a class="logo" href="#home"><span class="mark">দ</span><span><span class="name"><span data-bn="দস্তরখান" data-en="Dastarkhan">দস্তরখান</span></span><br><span class="sub"><span data-bn="ফাইন ডাইনিং বাংলা রেস্তোরাঁ" data-en="Fine Dining Bengali Restaurant">ফাইন ডাইনিং বাংলা রেস্তোরাঁ</span></span></span></a>
 <nav class="main"><a href="#home"><span data-bn="হোম" data-en="Home">হোম</span></a><a href="#about"><span data-bn="আমাদের কথা" data-en="About">আমাদের কথা</span></a><a href="#menu"><span data-bn="মেনু" data-en="Menu">মেনু</span></a><a href="#sets"><span data-bn="সেট মেনু" data-en="Set Menu">সেট মেনু</span></a><a href="#gallery"><span data-bn="গ্যালারি" data-en="Gallery">গ্যালারি</span></a><a href="#reviews"><span data-bn="রিভিউ" data-en="Reviews">রিভিউ</span></a><a href="#book"><span data-bn="টেবিল বুকিং" data-en="Book a Table">টেবিল বুকিং</span></a><a href="#contact"><span data-bn="যোগাযোগ" data-en="Contact">যোগাযোগ</span></a></nav>
 <div class="lang"><button id="langBn" class="on">বাংলা</button><button id="langEn">EN</button></div>
-<button class="cartbtn" id="cartOpen"><svg class="cart-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="20" r="1.6" fill="currentColor" stroke="none"/><circle cx="17" cy="20" r="1.6" fill="currentColor" stroke="none"/><path d="M2.5 3h2.2l2.5 12.2a1.6 1.6 0 0 0 1.6 1.3h7.9a1.6 1.6 0 0 0 1.6-1.2L20.5 7H6"/></svg><span data-bn="কার্ট" data-en="Cart">কার্ট</span><span class="count" id="cartCount">0</span></button>
+<button class="cartbtn" id="cartOpen"><span data-bn="কার্ট" data-en="Cart">কার্ট</span><span class="count" id="cartCount">0</span></button>
 <button class="burger" id="burger" aria-label="menu"><span></span><span></span><span></span></button>
 </div></header>
 <div class="mobile-menu" id="mobileMenu"><a href="#home"><span data-bn="হোম" data-en="Home">হোম</span></a><a href="#about"><span data-bn="আমাদের কথা" data-en="About">আমাদের কথা</span></a><a href="#menu"><span data-bn="মেনু" data-en="Menu">মেনু</span></a><a href="#sets"><span data-bn="সেট মেনু" data-en="Set Menu">সেট মেনু</span></a><a href="#gallery"><span data-bn="গ্যালারি" data-en="Gallery">গ্যালারি</span></a><a href="#reviews"><span data-bn="রিভিউ" data-en="Reviews">রিভিউ</span></a><a href="#book"><span data-bn="টেবিল বুকিং" data-en="Book a Table">টেবিল বুকিং</span></a><a href="#contact"><span data-bn="যোগাযোগ" data-en="Contact">যোগাযোগ</span></a></div>
