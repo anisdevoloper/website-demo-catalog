@@ -332,9 +332,9 @@ form label{display:block}
 <section id="track" style="padding-top:0" class="std-pad-t"><div class="wrap">
     <div class="sec-head"><div class="kicker" data-bn="অর্ডার ট্র্যাকিং" data-en="Order Tracking">অর্ডার ট্র্যাকিং</div>
     <h2 data-bn="আপনার কাপড় এখন কোথায়?" data-en="Where are your clothes now?">আপনার কাপড় এখন কোথায়?</h2>
-    <p data-bn="পিকআপের সময় দেওয়া কোডটি লিখুন (ডেমো কোড: DEMO123)।" data-en="Enter the code given at pickup (demo code: DEMO123).">পিকআপের সময় দেওয়া কোডটি লিখুন (ডেমো কোড: DEMO123)।</p></div>
+    <p data-bn="পিকআপের সময় দেওয়া কোডটি লিখুন (উদাহরণ কোড: TRACK123)।" data-en="Enter the code given at pickup (example code: TRACK123).">পিকআপের সময় দেওয়া কোডটি লিখুন (উদাহরণ কোড: TRACK123)।</p></div>
     <div class="track-box reveal"><div class="track-row">
-    <input id="trackCode" type="text" placeholder="DEMO123" aria-label="Tracking code">
+    <input id="trackCode" type="text" placeholder="TRACK123" aria-label="Tracking code">
     <button class="btn btn-pri" id="trackBtn" data-bn="খুঁজুন" data-en="Track">খুঁজুন</button></div>
     <p id="trackMsg" style="margin-top:16px;font-weight:700;color:var(--pri2)"></p>
     <div class="tsteps"><div class="tstep"><i>1</i><span data-bn="পিকআপ হয়েছে" data-en="Picked up">পিকআপ হয়েছে</span></div><div class="tstep"><i>2</i><span data-bn="ধোয়া চলছে" data-en="Washing">ধোয়া চলছে</span></div><div class="tstep"><i>3</i><span data-bn="আয়রন ও প্যাকিং" data-en="Iron & packing">আয়রন ও প্যাকিং</span></div><div class="tstep"><i>4</i><span data-bn="ডেলিভারিতে" data-en="Out for delivery">ডেলিভারিতে</span></div></div></div></div></section>
@@ -441,12 +441,12 @@ const T={bn:{kg:'কেজি হিসাব',items:'আইটেম হিস�
  calcMsg:(n,l)=>'আসসালামু আলাইকুম, '+n+' থেকে পিকআপ বুক করতে চাই।\n'+l,
  bookMsg:n=>'আসসালামু আলাইকুম, '+n+' থেকে লন্ড্রি পিকআপ বুক করতে চাই।',
  name:'নাম',phone:'মোবাইল',area:'এলাকা',date:'পিকআপের তারিখ',slot:'সময়',note:'নোট',total:'সর্বমোট আনুমানিক',
- trackOk:'আপনার অর্ডারের অবস্থা:',trackBad:'এই কোডে কোনো অর্ডার পাওয়া যায়নি। ডেমো কোড: DEMO123'},
+ trackOk:'আপনার অর্ডারের অবস্থা:',trackBad:'এই কোডে কোনো অর্ডার পাওয়া যায়নি। উদাহরণ কোড: TRACK123'},
  en:{kg:'By weight',items:'Items',pickup:'Pickup & delivery',free:'Free',express:'Express (+50%)',
  calcMsg:(n,l)=>'Hello, I want to book a pickup from '+n+'.\n'+l,
  bookMsg:n=>'Hello, I want to book a laundry pickup from '+n+'.',
  name:'Name',phone:'Mobile',area:'Area',date:'Pickup date',slot:'Time slot',note:'Note',total:'Estimated total',
- trackOk:'Your order status:',trackBad:'No order found for this code. Demo code: DEMO123'}};
+ trackOk:'Your order status:',trackBad:'No order found for this code. Example code: TRACK123'}};
 function setLang(l){LANG=l;document.body.classList.toggle('en',l==='en');document.documentElement.lang=l==='en'?'en':'bn';
  document.querySelectorAll('[data-bn]').forEach(e=>{e.textContent=l==='en'?e.dataset.en:e.dataset.bn});
  document.querySelectorAll('[data-bn-ph]').forEach(e=>{e.placeholder=l==='en'?e.dataset.enPh:e.dataset.bnPh});
@@ -510,7 +510,7 @@ const trackBtn=document.getElementById('trackBtn');
 if(trackBtn){trackBtn.addEventListener('click',()=>{
  const code=document.getElementById('trackCode').value.trim().toUpperCase();
  const msg=document.getElementById('trackMsg'),steps=document.querySelectorAll('.tstep');
- if(code==='DEMO123'){msg.textContent=T[LANG].trackOk;steps.forEach((s,i)=>s.classList.toggle('done',i<3));}
+ if(code==='TRACK123'){msg.textContent=T[LANG].trackOk;steps.forEach((s,i)=>s.classList.toggle('done',i<3));}
  else{msg.textContent=T[LANG].trackBad;steps.forEach(s=>s.classList.remove('done'));}});}
 
 
