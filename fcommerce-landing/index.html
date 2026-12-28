@@ -155,7 +155,14 @@ header .callbtn{color:#fff!important}
 header .burger:empty::before{content:"\2630";font-size:20px;line-height:1}
 header .cartbtn{color:#fff!important}
 </style>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23052e16'/%3E%3Ctext x='32' y='42' font-size='30' font-family='sans-serif' font-weight='800' fill='%23fff' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E"></head>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23052e16'/%3E%3Ctext x='32' y='42' font-size='30' font-family='sans-serif' font-weight='800' fill='%23fff' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E"><style id="fix12-tekbazar-mobile-card">
+/* fix12: mobile product card was squeezed into 3-col grid (100px wide, tall) */
+@media(max-width:760px){
+ .layout-b .grid,.grid{grid-template-columns:1fr!important}
+ .card .ph img{height:auto!important;aspect-ratio:4/3;object-fit:cover;width:100%}
+}
+</style>
+</head>
 <body class="layout-b hdr-fcommerce trust-fcommerce">
 <header><div class="nav"><a class="logo" href="#top">টেকবাজার</a>
 <span class="hdr-extra"><span data-bn="আজকের অফার" data-en="Today’s offer">আজকের অফার</span></span><nav><a href="#items"><span data-bn="অফারটি দেখুন" data-en="See the Offer">অফারটি দেখুন</span></a><a href="#trust"><span data-bn="আস্থা" data-en="Trust">আস্থা</span></a><a href="#faq"><span data-bn="জিজ্ঞাসা" data-en="FAQ">জিজ্ঞাসা</span></a><a href="#contact"><span data-bn="যোগাযোগ" data-en="Contact">যোগাযোগ</span></a></nav>
