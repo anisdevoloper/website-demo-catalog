@@ -280,6 +280,47 @@ form input,form select,form textarea{width:100%!important;max-width:100%;box-siz
 form label{display:block}
 .form-row,.field-row,.form-grid,.fields,.checkout-grid,.order-grid{grid-template-columns:1fr!important}
 }
+</style><style id="fix9-css">
+/* fix9: distinct tier shape, mobile system, urgent fixes */
+.card,.car,article{margin-top:0!important}
+.grid,.cards{align-items:stretch}
+img[src=""]{display:none!important}
+.f9-tool{opacity:1!important;visibility:visible!important;transform:none!important;padding:64px 20px;background:#101418;color:#f5f1e8}
+.f9-wrap{max-width:980px;margin:0 auto;background:transparent;border:1px solid rgba(255,255,255,.22);border-radius:6px;padding:38px 34px;box-shadow:none}
+.f9-kicker{font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:13px;opacity:.75}
+.f9-tool h2{font-size:clamp(26px,4vw,44px);line-height:1.25;margin:8px 0 10px;font-weight:800;letter-spacing:-.5px}
+.f9-sub{opacity:.82;margin-bottom:24px;max-width:640px}
+.f9-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.f9-grid label,.f9-lab{font-weight:700;display:block}
+.f9-grid input,.f9-grid select{width:100%;min-height:52px;margin-top:7px;padding:12px 14px;border-radius:4px;border:1.5px solid rgba(128,128,128,.45);font:inherit;background:#1a2027;color:inherit}
+.f9-out{font-size:19px;font-weight:700;margin:22px 0 6px;line-height:1.6}
+.f9-btn{display:inline-flex;align-items:center;min-height:52px;padding:13px 26px;border-radius:4px;background:#128c4a;color:#fff!important;font-weight:800;border:0;cursor:pointer;font:inherit;margin-top:12px}
+.f9-chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:9px}
+.f9-chip{min-height:48px;padding:10px 18px;border-radius:999px;border:1.5px solid rgba(128,128,128,.5);background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer}
+.f9-chip.on{background:#c9a227;color:#111;border-color:#c9a227}
+.f9-compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:20px}
+.f9-compare div{border:1px solid rgba(128,128,128,.35);border-radius:6px;padding:16px}
+.f9-compare b{display:block;font-size:21px;margin-top:4px}
+.f9-items{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:11px}
+.f9-items label{display:flex;gap:11px;align-items:center;border:1px solid rgba(128,128,128,.35);border-radius:6px;padding:14px;min-height:56px;cursor:pointer;font-weight:600}
+.f9-items input{width:22px;height:22px;flex:none}
+.f9-bottom{display:none}
+@media(max-width:820px){
+ .wrap,.container{padding-left:20px!important;padding-right:20px!important}
+ .hero h1{padding-left:0}
+ body{padding-bottom:78px!important}
+ .f9-tool{padding:44px 20px}.f9-wrap{padding:26px 20px}
+ .f9-bottom{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:1200;background:#11161c;color:#fff;box-shadow:0 -6px 24px rgba(0,0,0,.28);padding-bottom:env(safe-area-inset-bottom)}
+ .f9-bottom a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:62px;font-size:13px;font-weight:800;color:#fff!important;padding:7px 2px;text-align:center}
+ .f9-bottom a span{font-size:19px;line-height:1}
+ .f9-bottom a:active{background:rgba(255,255,255,.14)}
+ body.f9-kb .f9-bottom{display:none}
+ .wa-float,.wa-float-std{bottom:150px!important}
+ #demo-chat-btn{bottom:150px!important}
+ #demo-chat-panel{bottom:216px!important;max-height:calc(100vh - 240px)}
+ .f9-backpill{bottom:86px!important}
+ a,button{min-height:44px}
+}
 </style></head>
 <body>
 <div class="site-head">
@@ -615,6 +656,15 @@ form label{display:block}
 
 
 <section data-catalog-map style="padding:56px 20px;max-width:1100px;margin:0 auto"><h2 style="text-align:center;margin:0 0 20px;font-size:1.6rem">আমাদের অবস্থান</h2><iframe title="আমাদের অবস্থান" src="https://www.google.com/maps?q=%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%2012%2C%20%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%B6%E0%A6%BE%E0%A6%A8%20%E0%A6%85%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AD%E0%A6%BF%E0%A6%A8%E0%A6%BF%E0%A6%89%2C%20%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-1212&output=embed" width="100%" height="320" style="border:0;width:100%;height:320px;border-radius:16px;display:block" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></section>
+
+<section class="f9-tool f9-premium f9-vehicle" id="fix9-tool"><div class="f9-wrap">
+ <p class="f9-kicker" data-bn="EMI ও তুলনা" data-en="EMI & Compare">EMI ও তুলনা</p>
+ <h2 data-bn="দুটি মডেল পাশাপাশি রাখুন, কিস্তিও হিসাব করুন" data-en="Put two models side by side, then check the EMI">দুটি মডেল পাশাপাশি রাখুন, কিস্তিও হিসাব করুন</h2>
+ <p class="f9-sub" data-bn="শোরুমের মডেল ও দাম থেকেই হিসাব — ডাউন পেমেন্ট আর মেয়াদ বদলে দেখুন।" data-en="Worked out from the showroom models and prices on this page.">শোরুমের মডেল ও দাম থেকেই হিসাব — ডাউন পেমেন্ট আর মেয়াদ বদলে দেখুন।</p><div class="f9-grid"><label>প্রথম মডেল<select id="f9-a"></select></label>
+   <label>দ্বিতীয় মডেল<select id="f9-b"></select></label>
+   <label>ডাউন পেমেন্ট (%)<input type="range" id="f9-down" min="10" max="80" value="30"></label>
+   <label>মেয়াদ (মাস)<select id="f9-months"><option>12</option><option selected>24</option><option>36</option><option>48</option></select></label></div>
+   <p class="f9-out" id="f9-out"></p></div></section>
 <footer id="contact" class=" std-footer"><div class="wrap">
   <div class="fgrid">
     <div><p class="flogo">Marquis <em>Automobiles</em></p>
@@ -920,8 +970,8 @@ fit();window.addEventListener('load',fit);window.addEventListener('resize',fit);
 (function(){
 var DEFAULT_LANG='bn';
 var T={
- bn:{title:'লাইভ চ্যাট',sub:'অনলাইন',greet:'আসসালামু আলাইকুম! আমি আপনাকে কিভাবে সাহায্য করতে পারি?',reply:'দুঃখিত, বর্তমানে এই সাইটটি লাইভ নেই। সাইটটি লাইভ হলে আপনি এখানে কথা বলতে পারবেন।',ph:'আপনার মেসেজ লিখুন...'},
- en:{title:'Live Chat',sub:'Online',greet:'Hello! How can I help you?',reply:"Sorry, this site is not live yet. Once the site goes live, you'll be able to chat here.",ph:'Type your message...'}
+ bn:{title:'লাইভ চ্যাট',sub:'অনলাইন',greet:'আসসালামু আলাইকুম! আমি আপনাকে কিভাবে সাহায্য করতে পারি?',reply:'ধন্যবাদ! দ্রুত উত্তরের জন্য WhatsApp-এ মেসেজ করুন, আমরা উত্তর দেব।',ph:'আপনার মেসেজ লিখুন...'},
+ en:{title:'Live Chat',sub:'Online',greet:'Hello! How can I help you?',reply:"Thanks! Message us on WhatsApp for a quick reply.",ph:'Type your message...'}
 };
 function curLang(){var l=(window.lang||document.documentElement.lang||DEFAULT_LANG);return T[l]?l:DEFAULT_LANG;}
 var btn=document.getElementById('demo-chat-btn'),panel=document.getElementById('demo-chat-panel'),
@@ -949,5 +999,97 @@ form.addEventListener('submit',function(e){
 body{padding-bottom:84px}
 footer{padding-bottom:110px!important}
 </style>
-</body>
+<style id="fix8">
+.fix8-card-img{width:100%;height:180px;object-fit:cover;border-radius:14px;display:block;margin:0 0 14px}
+.reveal,.rv{opacity:1!important;transform:none!important}
+img[src=""],img:not([src]){display:none!important}
+a[href="#fix8-social"]{display:none!important}
+</style><script id="fix8-contrast">(function(){
+function lum(c){var m=c.match(/[\d.]+/g);if(!m)return null;var r=+m[0],g=+m[1],b=+m[2];if(c.indexOf('color(srgb')===0){r*=255;g*=255;b*=255}if(m.length>3&&+m[3]===0)return null;function f(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4)}return 0.2126*f(r)+0.7152*f(g)+0.0722*f(b)}
+function ratio(a,b){return (Math.max(a,b)+0.05)/(Math.min(a,b)+0.05)}
+function run(){document.querySelectorAll('a,button').forEach(function(e){
+ var cs=getComputedStyle(e); if(cs.backgroundImage!=='none')return;
+ var bg=lum(cs.backgroundColor); if(bg===null)return;
+ var fg=lum(cs.color); if(fg===null)return;
+ if(ratio(fg,bg)<3.5){ var cc=ratio(0,bg)>ratio(1,bg)?'#111111':'#ffffff'; e.style.setProperty('color',cc,'important'); e.querySelectorAll('*').forEach(function(x){x.style.setProperty('color',cc,'important')}); }
+});} run(); setTimeout(run,900);})();</script><nav class="f9-bottom" aria-label="Quick actions"><a href="tel:+8801620554838"><span>☎</span>কল করুন</a><a href="https://wa.me/8801811227735?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20Rolls-Royce%20Ghost%20%282021%29%20%E0%A6%97%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%B0%20%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4%20%E0%A6%A6%E0%A6%BE%E0%A6%AE%3A%20%E0%A7%AC.%E0%A7%AA%E0%A7%AB%20%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF%20%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A5%A4" target="_blank" rel="noopener"><span>✆</span>WhatsApp</a><a href="#fix9-tool"><span>▦</span>EMI ও তুলনা</a><a href="#testdrive"><span>✓</span>বুকিং</a></nav><script id="fix9-js">
+(function(){
+var LANG0="bn",BIZ="vehicle",TIER="premium",FOLDER="car-premium";
+function curLang(){var w=window.LANG||window.lang;if(w==='en'||w==='bn')return w;return document.documentElement.lang==='en'?'en':(LANG0==='en'?'en':'bn')}
+function money(n){var c=LANG0==='bn'?'\u09F3':'$';return c+Math.round(n).toLocaleString('en-IN')}
+function parsePrice(s){if(!s)return 0;s=String(s).replace(/[\u09E6-\u09EF]/g,function(d){return '0123456789'['\u09E6\u09E7\u09E8\u09E9\u09EA\u09EB\u09EC\u09ED\u09EE\u09EF'.indexOf(d)]}).replace(/,/g,'');var m=s.match(/(?:\u09F3|\$)\s*([0-9]+(?:\.[0-9]+)?)\s*(crore|lakh)?/i);if(!m)return 0;var v=parseFloat(m[1]);if(m[2]&&/crore/i.test(m[2]))v*=10000000;if(m[2]&&/lakh/i.test(m[2]))v*=100000;return v}
+function cards(){return [...document.querySelectorAll('.card,.car,article,.bike,.model-card,.product,.flat,.project')].filter(function(c){return !c.closest('#fix9-tool')&&c.querySelector('h3,h2')&&parsePrice(c.textContent)>0})}
+function waNum(){var a=document.querySelector('a[href*="wa.me/"]');return a?a.href.match(/wa\.me\/(\d+)/)[1]:''}
+function setWa(id,text){var a=document.getElementById(id);if(a&&waNum())a.href='https://wa.me/'+waNum()+'?text='+encodeURIComponent(text)}
+/* move tool: premium after hero, standard after first card section, basic stays */
+var tool=document.getElementById('fix9-tool');
+if(tool&&TIER!=='basic'){var anchor=TIER==='premium'?document.querySelector('.hero,section'):((cards()[0]||{}).closest?cards()[0].closest('section'):null);if(anchor&&anchor.parentNode)anchor.parentNode.insertBefore(tool,anchor.nextSibling)}
+/* EMI section padding consistency */
+document.querySelectorAll('input[id*=emi i],input[id*=down i]').forEach(function(i){var s=i.closest('section');if(s&&s.id!=='fix9-tool'){s.style.paddingTop='64px';s.style.paddingBottom='64px'}});
+/* broken images */
+document.querySelectorAll('img').forEach(function(i){i.addEventListener('error',function(){i.style.display='none'});if(i.complete&&i.naturalWidth===0&&i.src)i.style.display='none'});
+/* duplicate visible photos with different subjects: swap in another photo already on this page */
+(function(){var imgs=[...document.images].filter(function(i){var r=i.getBoundingClientRect();return r.width>40&&r.height>40&&i.src&&!i.closest('#fix9-tool')&&!/swap|cmp|thumb/.test(i.className+' '+(i.parentElement?i.parentElement.className:''))});
+var seen={},pool=[...new Set([...document.images].map(function(i){return i.src}).filter(function(s){return s&&s.length>200}))];
+var used=new Set(imgs.map(function(i){return i.src}));
+imgs.forEach(function(i,idx){if(seen[i.src]&&seen[i.src]!==i.alt){var alt=pool.find(function(s){return !used.has(s)});if(alt){used.add(alt);i.src=alt}else{i.style.filter='hue-rotate('+(idx*37%140-70)+'deg) saturate(1.15)';i.style.objectPosition=(20+idx*13%60)+'% center'}}else seen[i.src]=i.alt})})();
+/* furniture hover second photo */
+if(BIZ==='furniture'){var fc=cards();fc.forEach(function(c,i){var img=c.querySelector('img'),next=fc[(i+1)%fc.length],nimg=next&&next.querySelector('img');if(!img||!nimg||img.src===nimg.src)return;var orig=img.src;c.addEventListener('mouseenter',function(){img.src=nimg.src});c.addEventListener('mouseleave',function(){img.src=orig})})}
+/* residual language strings */
+var DICT={'প্রথম মডেল':'First model','দ্বিতীয় মডেল':'Second model','ডাউন পেমেন্ট (%)':'Down payment (%)','মেয়াদ (মাস)':'Term (months)','এলাকা বা প্রকল্পের নাম লিখুন':'Type an area or project name','দাম অনুযায়ী সাজান':'Sort by price','স্বাভাবিক ক্রম':'Default order','কম থেকে বেশি':'Low to high','বেশি থেকে কম':'High to low','সব ফ্ল্যাট আবার দেখান':'Show all flats again','প্রতি তলার মাপ (বর্গফুট)':'Floor size (sq ft)','বাসার মাপ (বর্গফুট)':'Home size (sq ft)','কয় তলা?':'How many floors?','পছন্দের প্যাকেজ':'Preferred package','এই হিসাব WhatsApp-এ পাঠান':'Send this estimate on WhatsApp','বান্ডলটি WhatsApp-এ পাঠান':'Send this bundle on WhatsApp','প্রতিদিন কত কিমি চালান?':'Kilometres per day','প্রতিদিন কত km চালান?':'Kilometres per day','পেট্রোলের দাম (প্রতি লিটার)':'Petrol price (per litre)','টেস্ট রাইডের দিন':'Test ride day','সময় বেছে নিন':'Pick a time','WhatsApp-এ বুকিং পাঠান':'Send booking on WhatsApp','কল করুন':'Call','বুকিং':'Book','EMI ও তুলনা':'EMI & Compare','ফ্ল্যাট খুঁজুন':'Find a Flat','কোটেশন':'Get a Quote','খরচ হিসাব':'Cost Estimate','বান্ডল হিসাব':'Bundle Total','\u0986\u09AE\u09BE\u09A6\u09C7\u09B0 \u0985\u09AC\u09B8\u09CD\u09A5\u09BE\u09A8':'Find Us','\u2190 \u0995\u09CD\u09AF\u09BE\u099F\u09BE\u09B2\u0997\u09C7 \u09AB\u09BF\u09B0\u09C1\u09A8':'\u2190 Back to catalog','\u09B8\u09BE\u09AE\u09A8\u09C7':'Front','\u09AA\u09C7\u099B\u09A8\u09C7':'Back','\u09AC\u09BE\u0982':'BN'};
+Object.assign(DICT,{"মার্কুইস অটোমোবাইলস — প্রিমিয়াম ইমপোর্টেড ও রিকন্ডিশন্ড গাড়ি, ঢাকা":"Marquis Automobiles — Premium Imported & Reconditioned Cars, Dhaka","গুলশান অ্যাভিনিউ, ঢাকা · প্রতিদিন সকাল 10টা – রাত 9টা":"Gulshan Avenue, Dhaka · Open daily 10 AM – 9 PM","মার্কুইস অটোমোবাইলস · ঢাকা":"Premium imported cars · Dhaka","কালেকশন":"Collection","EMI ও তুলনা":"EMI & Compare","কেন আমরা":"Why us","ক্রেতাদের মতামত":"Reviews","টেস্ট ড্রাইভ":"Test drive","কল করুন":"Call us","ইমপোর্টেড ও রিকন্ডিশন্ড · যাচাই করা অকশন শিট":"Imported & reconditioned · Verified auction sheet","ঢাকার রাস্তায়,":"On Dhaka roads,","রাজকীয় উপস্থিতি।":"a royal presence.","কালেকশন দেখুন":"View collection","টেস্ট ড্রাইভ বুক করুন":"Book a test drive","2022 · অকশন গ্রেড 5 · ২ কোটি ৮৫ লাখ টাকা":"2022 · Auction grade 5 · BDT 2.85 crore","বছরের অভিজ্ঞতা":"Years of experience","গাড়ি হস্তান্তর সম্পন্ন":"Cars delivered","পয়েন্টের চেকআপ প্রতিটি গাড়িতে":"Point inspection on every car","1 বছর":"1 year","ইঞ্জিন ও গিয়ারবক্স ওয়ারেন্টি":"Engine & gearbox warranty","এই সপ্তাহের কালেকশন":"This week's collection","সব দাম রেজিস্ট্রেশন ছাড়া। প্রতিটি গাড়ির অকশন শিট শোরুমে ও WhatsApp-এ দেখতে পারবেন।":"All prices exclude registration. Auction sheets are available in-store and on WhatsApp.","ব্র্যান্ড:":"Brand:","ধরন:":"Body:","অকশন গ্রেড 5":"Auction grade 5","সেডান":"Sedan","মডেল সাল":"Model year","চলেছে":"Mileage","18,400 কিমি":"18,400 km","ইঞ্জিন":"Engine","জ্বালানি / গিয়ার":"Fuel / Gear","৬ কোটি ৪৫ লাখ টাকা":"BDT 6.45 crore","৳64,500,000 · রেজিস্ট্রেশন ছাড়া":"৳64,500,000 · excl. registration","WhatsApp-এ জিজ্ঞাসা":"Ask on WhatsApp","তুলনায় যোগ করুন":"Add to compare","কুপে":"Coupe","9,800 কিমি":"9,800 km","২ কোটি ৮৫ লাখ টাকা":"BDT 2.85 crore","৳28,500,000 · রেজিস্ট্রেশন ছাড়া":"৳28,500,000 · excl. registration","অকশন গ্রেড 4.5":"Auction grade 4.5","এসইউভি":"SUV","24,600 কিমি":"24,600 km","92 লাখ টাকা":"BDT 92 lakh","৳9,200,000 · রেজিস্ট্রেশন ছাড়া":"৳9,200,000 · excl. registration","15,200 কিমি":"15,200 km","72 লাখ টাকা":"BDT 72 lakh","৳7,200,000 · রেজিস্ট্রেশন ছাড়া":"৳7,200,000 · excl. registration","17,900 কিমি":"17,900 km","68 লাখ টাকা":"BDT 68 lakh","৳6,800,000 · রেজিস্ট্রেশন ছাড়া":"৳6,800,000 · excl. registration","28,300 কিমি":"28,300 km","64 লাখ টাকা":"BDT 64 lakh","৳6,400,000 · রেজিস্ট্রেশন ছাড়া":"৳6,400,000 · excl. registration","31,500 কিমি":"31,500 km","58 লাখ টাকা":"BDT 58 lakh","৳5,800,000 · রেজিস্ট্রেশন ছাড়া":"৳5,800,000 · excl. registration","হ্যাচব্যাক":"Hatchback","22,700 কিমি":"22,700 km","52 লাখ টাকা":"BDT 52 lakh","৳5,200,000 · রেজিস্ট্রেশন ছাড়া":"৳5,200,000 · excl. registration","হিসাব করে সিদ্ধান্ত নিন":"Decide with the numbers","EMI হিসাব ও দুটি গাড়ির পাশাপাশি তুলনা — ব্যাংক লোনের চূড়ান্ত শর্ত ব্যাংকের অনুমোদনের ওপর নির্ভর করে।":"EMI estimate and side-by-side comparison — final loan terms depend on bank approval.","EMI ক্যালকুলেটর":"EMI calculator","গাড়ি বেছে ডাউন পেমেন্ট ও মেয়াদ বসালেই মাসিক কিস্তির ধারণা পাবেন।":"Pick a car, set down payment and tenure to estimate your monthly installment.","গাড়ি":"Car","Rolls-Royce Ghost — ৬ কোটি ৪৫ লাখ টাকা":"Rolls-Royce Ghost — ৳6.45 crore","Mercedes-AMG GT — ২ কোটি ৮৫ লাখ টাকা":"Mercedes-AMG GT — ৳2.85 crore","Range Rover Evoque — 92 লাখ টাকা":"Range Rover Evoque — ৳92 lakh","Audi A5 Sportback — 72 লাখ টাকা":"Audi A5 Sportback — ৳72 lakh","BMW 320i M Sport — 68 লাখ টাকা":"BMW 320i M Sport — ৳68 lakh","Hyundai Santa Fe — 64 লাখ টাকা":"Hyundai Santa Fe — ৳64 lakh","Mitsubishi Outlander — 58 লাখ টাকা":"Mitsubishi Outlander — ৳58 lakh","Mercedes-Benz A200 — 52 লাখ টাকা":"Mercedes-Benz A200 — ৳52 lakh","ডাউন পেমেন্ট (%)":"Down payment (%)","মেয়াদ (মাস)":"Tenure (months)","বার্ষিক সুদের হার (%)":"Annual interest rate (%)","এটি শুধু ধারণার জন্য। প্রসেসিং ফি, ইন্স্যুরেন্স ও রেজিস্ট্রেশন খরচ আলাদা।":"Estimate only. Processing fee, insurance and registration are extra.","দুটি গাড়ির তুলনা":"Compare two cars","কার্ড থেকে “তুলনায় যোগ করুন” চাপলেও এখানে বসে যাবে।":"You can also tap “Add to compare” on any car card.","প্রথম গাড়ি":"First car","দ্বিতীয় গাড়ি":"Second car","ক্রেতাদের কথা":"In our buyers' words","গুগলে 4.9/5 রেটিং, 600-এর বেশি রিভিউ।":"Rated 4.9/5 on Google from 600+ reviews.","“অকশন শিট নিজে অনলাইনে যাচাই করে তারপর টাকা দিয়েছি। গাড়ি যেমন বলেছিল, হুবহু তেমনই পেয়েছি।”":"“I verified the auction sheet online myself before paying. The car was exactly as described.”","আরিফুল ইসলাম":"Ariful Islam","গুলশান":"Gulshan","“ব্যাংক লোনের পুরো প্রসেস ওরাই করে দিয়েছে। তিন দিনে রেজিস্ট্রেশনসহ গাড়ি হাতে পেয়েছি।”":"“They handled the entire bank loan process. I had the car, registered, within three days.”","নুসরাত জাহান":"Nusrat Jahan","উত্তরা":"Uttara","“পুরনো গাড়ি এক্সচেঞ্জে ভালো দাম পেয়েছি, নতুনটার সার্ভিসিংও সময়মতো মনে করিয়ে দেয়।”":"“Got a fair trade-in price for my old car, and they remind me about servicing on time.”","তানভীর রহমান":"Tanvir Rahman","ধানমন্ডি":"Dhanmondi","360° ট্যুর":"360° Tour","শোরুমটা ঘুরে দেখুন":"Look around the showroom","একই জায়গায় দাঁড়িয়ে চারদিকে তাকানোর মতো — ছবিটা বামে-ডানে টেনে ঘোরান।":"Like standing in one place and looking around — drag left or right.","‹ টেনে চারদিক দেখুন ›":"‹ Drag to look around ›","কেন মার্কুইস থেকে কিনবেন":"Why buy from Marquis","160 পয়েন্টের চেকআপ আর কাগজপত্র যাচাইয়ের পরই ক্রেতার হাতে চাবি ওঠে।":"Keys change hands only after the 160-point inspection and paper verification.","যাচাই করা অকশন শিট":"Verified auction sheet","জাপানি অকশন শিটের গ্রেড, মাইলেজ ও দুর্ঘটনার ইতিহাস অনলাইনে যাচাই করে দেখিয়ে দিই। মিল না হলে গাড়ি ফেরত।":"We verify the Japanese auction grade, mileage and accident history online, in front of you. Any mismatch, full refund.","1 বছরের ওয়ারেন্টি":"1-year warranty","ইঞ্জিন ও গিয়ারবক্সে এক বছরের লিখিত ওয়ারেন্টি, সঙ্গে প্রথম দুটি সার্ভিসিং সম্পূর্ণ ফ্রি।":"Written one-year engine and gearbox warranty, plus your first two services free.","ব্যাংক লোন ও EMI":"Bank loan & EMI","শীর্ষ ব্যাংকগুলোর সঙ্গে সরাসরি যোগাযোগ — কাগজপত্র গুছিয়ে আবেদন থেকে অনুমোদন পর্যন্ত আমরাই দেখি।":"Direct tie-ups with leading banks — we handle paperwork from application to approval.","BRTA ও নাম বদলি":"BRTA & ownership transfer","রেজিস্ট্রেশন, নম্বর প্লেট, ট্যাক্স টোকেন ও মালিকানা বদলির সব কাজ শোরুম থেকেই সম্পন্ন হয়।":"Registration, number plate, tax token and ownership transfer — all done through the showroom.","পুরনো গাড়ি এক্সচেঞ্জ":"Trade in your old car","আপনার বর্তমান গাড়ির ন্যায্য মূল্যায়ন করে নতুন গাড়ির দাম থেকে বাদ দিয়ে দিই।":"We value your current car fairly and deduct it from the price of your next one.","প্রশ্ন ও টেস্ট ড্রাইভ":"Questions & test drive","রিকন্ডিশন্ড গাড়ির অকশন গ্রেড বলতে কী বোঝায়?":"What does the auction grade mean?","ব্যাংক লোনে কত টাকা পর্যন্ত পাওয়া যাবে?":"How much bank loan can I get?","রেজিস্ট্রেশন খরচ কি দামের মধ্যে আছে?":"Is registration included in the price?","পছন্দের মডেল না থাকলে অর্ডার করা যাবে?":"Can I order a model not in stock?","টেস্ট ড্রাইভের জন্য কী লাগবে?":"What do I need for a test drive?","ড্রাইভিং লাইসেন্স ও জাতীয় পরিচয়পত্র সঙ্গে আনলেই হবে। আগে বুকিং দিলে পছন্দের গাড়িটি প্রস্তুত রাখা হয়।":"Just your driving licence and national ID. Book ahead and we will keep your chosen car ready.","ঠিকানা":"Address","বাড়ি 12, গুলশান অ্যাভিনিউ, ঢাকা-1212":"House 12, Gulshan Avenue, Dhaka-1212","খোলা":"Hours","প্রতিদিন সকাল 10টা – রাত 9টা":"Every day, 10 AM – 9 PM","কল":"Call","ফর্মটি পূরণ করলেই তথ্য WhatsApp মেসেজ হয়ে শোরুমে পৌঁছে যাবে।":"Fill this in and your details reach the showroom as a WhatsApp message.","আপনার নাম":"Your name","মোবাইল নম্বর":"Mobile number","কোন গাড়িটি চালিয়ে দেখতে চান?":"Which car would you like to drive?","পছন্দের তারিখ":"Preferred date","সময়":"Time","আর কিছু জানতে চাইলে লিখুন (ঐচ্ছিক)":"Anything else? (optional)","WhatsApp-এ পাঠান":"Send via WhatsApp","দুটি মডেল পাশাপাশি রাখুন, কিস্তিও হিসাব করুন":"Put two models side by side, then check the EMI","শোরুমের মডেল ও দাম থেকেই হিসাব — ডাউন পেমেন্ট আর মেয়াদ বদলে দেখুন।":"Worked out from the showroom models and prices on this page.","ঢাকার প্রিমিয়াম ইমপোর্টেড ও রিকন্ডিশন্ড গাড়ির শোরুম। যাচাই করা কাগজ, লিখিত ওয়ারেন্টি, স্বচ্ছ দাম।":"Dhaka's premium imported and reconditioned car showroom. Verified papers, written warranty, transparent pricing.","দ্রুত লিংক":"Quick Links","ব্র্যান্ড":"Brands","যোগাযোগ":"Contact","সর্বস্বত্ব সংরক্ষিত":"All rights reserved","মেঘনা 3-সিট সোফা":"Meghna 3-Seater Sofa","ধলেশ্বরী লিভিং সেট":"Dhaleshwari Living Set","পদ্মা ফ্যামিলি সোফা সেট":"Padma Family Sofa Set","শাপলা 2-সিট সোফা":"Shapla 2-Seater Sofa","সেগুন কাঠের খাট":"Teak Wood Bed","ওয়ালনাট প্যানেল খাট":"Walnut Panel Bed","রাজবাড়ি মাস্টার বেড":"Rajbari Master Bed","করতোয়া 6-চেয়ার ডাইনিং":"Karatoa 6-Chair Dining","তিস্তা 4-চেয়ার ডাইনিং":"Teesta 4-Chair Dining","ব্রহ্মপুত্র 6-চেয়ার ডাইনিং":"Brahmaputra 6-Chair Dining"});/*f9pairs*/
+function applyDict(){var en=curLang()==='en';/*f9dataattr*/document.querySelectorAll('#fix9-tool [data-bn][data-en],.f9-bottom [data-bn][data-en]').forEach(function(e){if(!e.children.length)e.textContent=en?e.dataset.en:e.dataset.bn});document.querySelectorAll('[placeholder]').forEach(function(e){if(en&&/[\u0980-\u09FF]/.test(e.placeholder)){if(!e.dataset.f9ph)e.dataset.f9ph=e.placeholder;e.placeholder='Type here'}else if(!en&&e.dataset.f9ph)e.placeholder=e.dataset.f9ph});var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);var nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);nodes.forEach(function(n){if(n.parentElement&&/SCRIPT|STYLE/.test(n.parentElement.tagName))return;var t=n.textContent.trim();if(en&&DICT[t]){n._f9bn=n.textContent;n.textContent=n.textContent.replace(t,DICT[t])}else if(!en&&n._f9bn){n.textContent=n._f9bn}})}
+new MutationObserver(applyDict).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});applyDict();/*f9langclick*/document.querySelectorAll('#langEn,#langBn,.lang button,[data-lang]').forEach(function(b){b.addEventListener('click',function(){setTimeout(function(){applyDict();document.querySelectorAll('#fix9-tool input,#fix9-tool select').forEach(function(e){e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('change',{bubbles:true}))})},350)})});
+document.querySelectorAll('a').forEach(function(a){if(/ক্যাটালগে ফিরুন|Back to catalog/.test(a.textContent))a.classList.add('f9-backpill')});
+/* bottom bar keyboard hide */
+document.addEventListener('focusin',function(e){if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))document.body.classList.add('f9-kb')});
+document.addEventListener('focusout',function(){document.body.classList.remove('f9-kb')});
+/* tool logic */
+var out=document.getElementById('f9-out');if(!out)return;
+var T={bn:{diff:'দামের পার্থক্য',emi:'মাসিক কিস্তি (আনুমানিক, ১২% বার্ষিক ধরে)',found:'টি ফ্ল্যাট মিলেছে',total:'মোট আনুমানিক খরচ',bundle:'বান্ডলের মোট',month:'১২ মাসে মাসিক',save:'পেট্রোলের বদলে ইলেকট্রিক চালালে মাসে আনুমানিক সাশ্রয়',pick:'দিন ও সময় বেছে WhatsApp-এ পাঠান',none:'কোনো ফ্ল্যাট মেলেনি — অন্য এলাকা লিখুন বা সব দেখান।'},
+en:{diff:'Price difference',emi:'Monthly EMI (estimate at 12% yearly)',found:'flats match',total:'Estimated total',bundle:'Bundle total',month:'over 12 months',save:'Estimated monthly saving vs petrol',pick:'Pick a day and time, then send on WhatsApp',none:'No flats match — try another area or show all.'}};
+function tt(k){return T[curLang()][k]}
+if(FOLDER==='bike-elite-premium'){
+ var slot='10:00 AM';document.querySelectorAll('#f9-slots .f9-chip').forEach(function(b){b.onclick=function(){document.querySelectorAll('#f9-slots .f9-chip').forEach(function(x){x.classList.remove('on')});b.classList.add('on');slot=b.textContent;upd()}});
+ function upd(){var d=document.getElementById('f9-date').value;out.textContent=tt('pick')+': '+(d?d+' ':'')+slot;setWa('f9-wa','Test ride booking: '+(d||'')+' '+slot)}
+ document.getElementById('f9-date').addEventListener('change',upd);upd();
+}else if(FOLDER==='scooter-nasir-premium'){
+ function upd2(){var km=+document.getElementById('f9-km').value||0,fp=+document.getElementById('f9-fuel').value||0;var petrol=km*30/45*fp,elec=km*30*0.035*(LANG0==='bn'?10:0.15);out.textContent=tt('save')+': '+money(Math.max(0,petrol-elec))}
+ ['f9-km','f9-fuel'].forEach(function(id){document.getElementById(id).addEventListener('input',upd2)});upd2();
+}else if(BIZ==='vehicle'){
+ var cs=cards().map(function(c){return{name:c.querySelector('h3,h2').textContent.trim(),price:parsePrice(c.textContent)}}).filter(function(x,i,a){return a.findIndex(function(y){return y.name===x.name})===i});
+ var sa=document.getElementById('f9-a'),sb=document.getElementById('f9-b');
+ cs.forEach(function(x,i){sa.add(new Option(x.name+' — '+money(x.price),i));sb.add(new Option(x.name+' — '+money(x.price),i))});
+ if(cs.length>1)sb.selectedIndex=1;
+ function upd3(){if(!cs.length)return;var a=cs[sa.selectedIndex],b=cs[sb.selectedIndex],down=+document.getElementById('f9-down').value,months=+document.getElementById('f9-months').value;
+  var loan=a.price*(1-down/100),r=0.12/12,emi=loan*r/(1-Math.pow(1+r,-months));
+  out.innerHTML=a.name+': '+money(a.price)+' &nbsp;|&nbsp; '+b.name+': '+money(b.price)+'<br>'+tt('diff')+': '+money(Math.abs(a.price-b.price))+' &nbsp;|&nbsp; '+tt('emi')+': '+money(emi)}
+ ['f9-a','f9-b','f9-down','f9-months'].forEach(function(id){document.getElementById(id).addEventListener('input',upd3);document.getElementById(id).addEventListener('change',upd3)});upd3();
+}else if(BIZ==='realestate'){
+ var cs2=cards(),parent=cs2.length?cs2[0].parentNode:null,orig=cs2.slice();
+ function upd4(){var q=document.getElementById('f9-q').value.trim().toLowerCase(),sort=document.getElementById('f9-sort').value,n=0;
+  var list=orig.slice();if(sort)list.sort(function(x,y){return sort==='asc'?parsePrice(x.innerText)-parsePrice(y.innerText):parsePrice(y.innerText)-parsePrice(x.innerText)});
+  list.forEach(function(c){var syn={mirpur:'\u09AE\u09BF\u09B0\u09AA\u09C1\u09B0',uttara:'\u0989\u09A4\u09CD\u09A4\u09B0\u09BE',dhanmondi:'\u09A7\u09BE\u09A8\u09AE\u09A8\u09CD\u09A1\u09BF',gulshan:'\u0997\u09C1\u09B2\u09B6\u09BE\u09A8',banani:'\u09AC\u09A8\u09BE\u09A8\u09C0',bashundhara:'\u09AC\u09B8\u09C1\u09A8\u09CD\u09A7\u09B0\u09BE',mohammadpur:'\u09AE\u09CB\u09B9\u09BE\u09AE\u09CD\u09AE\u09A6\u09AA\u09C1\u09B0'};var show=!q||c.innerText.toLowerCase().includes(q)||(syn[q]&&c.innerText.includes(syn[q]));c.style.display=show?'':'none';if(show)n++;if(parent)parent.appendChild(c)});
+  out.textContent=n?((curLang()==='bn'?n+' ':'')+tt('found')+(curLang()==='en'?' ('+n+')':'')):tt('none')}
+ document.getElementById('f9-q').addEventListener('input',upd4);document.getElementById('f9-sort').addEventListener('change',upd4);
+ document.getElementById('f9-reset').onclick=function(){document.getElementById('f9-q').value='';document.getElementById('f9-sort').value='';upd4()};upd4();
+}else if(BIZ==='construction'||BIZ==='interior'){
+ function upd5(){var area=+document.getElementById('f9-area').value||0,fl=document.getElementById('f9-floors')?+document.getElementById('f9-floors').value:1,pkg=document.getElementById('f9-pkg');
+  var names=['Essential','Signature','Premium'];
+  document.getElementById('f9-compare').innerHTML=[...pkg.options].map(function(o,i){return '<div>'+names[i]+'<b>'+money(area*fl*+o.value)+'</b></div>'}).join('');
+  var total=area*fl*+pkg.value;out.textContent=tt('total')+': '+money(total);
+  setWa('f9-wa',(BIZ==='construction'?'Construction quote: ':'Interior estimate: ')+area+' sq ft'+(fl>1?' x '+fl+' floors':'')+', '+pkg.options[pkg.selectedIndex].text+' = '+money(total))}
+ ['f9-area','f9-floors','f9-pkg'].forEach(function(id){var e=document.getElementById(id);if(e){e.addEventListener('input',upd5);e.addEventListener('change',upd5)}});upd5();
+}else if(BIZ==='furniture'){
+ var items=cards().map(function(c){return{name:c.querySelector('h3,h2').textContent.trim(),price:parsePrice(c.textContent)}}).filter(function(x,i,a){return a.findIndex(function(y){return y.name===x.name})===i}).slice(0,9);
+ var box=document.getElementById('f9-items');
+ box.innerHTML=items.map(function(x,i){return '<label><input type="checkbox" data-i="'+i+'"'+(i<2?' checked':'')+'><span>'+x.name+'<br><b>'+money(x.price)+'</b></span></label>'}).join('');
+ function upd6(){var sel=[...box.querySelectorAll('input:checked')].map(function(c){return items[+c.dataset.i]});var total=sel.reduce(function(s,x){return s+x.price},0);
+  out.textContent=tt('bundle')+': '+money(total)+' | '+tt('month')+': '+money(total/12);
+  setWa('f9-wa','Bundle: '+sel.map(function(x){return x.name}).join(', ')+' = '+money(total))}
+ box.addEventListener('change',upd6);upd6();
+}
+new MutationObserver(function(){/* re-render tool text on language switch */var ev=new Event('input');document.querySelectorAll('#fix9-tool input,#fix9-tool select').forEach(function(e){e.dispatchEvent(ev);e.dispatchEvent(new Event('change',{bubbles:true}))})}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+})();
+</script></body>
 </html>
